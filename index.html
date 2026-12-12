@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سارا محمدی | مشاور سئو و رشد ارگانیک</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/Vazirmatn-font-face.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <div class="logo">سارا محمدی</div>
+      <ul class="nav-links">
+        <li><a href="#about">درباره</a></li>
+        <li><a href="#services">خدمات</a></li>
+        <li><a href="#contact">تماس</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle">حالت تاریک</button>
+    </nav>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <h1>رشد ارگانیک پایدار برای کسب‌وکار شما</h1>
+      <p>مشاور سئو با بیش از ۸ سال تجربه در کمک به برندهای ایرانی برای رسیدن به رتبه اول گوگل و افزایش ترافیک هدفمند.</p>
+      <a href="#contact" class="btn">رزرو مشاوره رایگان</a>
+    </div>
+  </section>
+  <section class="section" id="about">
+    <div class="container">
+      <h2>چرا با من کار کنید؟</h2>
+      <div class="grid">
+        <div class="card"><h3>استراتژی داده‌محور</h3><p>تصمیم‌ها بر اساس آنالیز واقعی، نه حدس و گمان.</p></div>
+        <div class="card"><h3>تمرکز روی ROI</h3><p>سئویی که فروش و لید واقعی بیاورد.</p></div>
+        <div class="card"><h3>آموزش تیم شما</h3><p>انتقال دانش تا خودتان ادامه دهید.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="services">
+    <div class="container">
+      <h2>خدمات</h2>
+      <div class="grid">
+        <div class="card"><h3>ممیزی سئو</h3><p>بررسی کامل فنی و محتوایی سایت.</p></div>
+        <div class="card"><h3>استراتژی محتوا</h3><p>تقویم محتوا و کلمات کلیدی سودآور.</p></div>
+        <div class="card"><h3>لینک‌سازی سفید</h3><p>افزایش اعتبار دامنه به روش پایدار.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="contact">
+    <div class="container" style="text-align:center;">
+      <h2>آماده رشد هستید؟</h2>
+      <p style="margin-bottom:24px;color:var(--muted);">جلسه ۱۵ دقیقه‌ای رایگان برای بررسی سایت شما</p>
+      <a href="mailto:sara@example.com" class="btn">ارسال ایمیل</a>
+      <a href="https://t.me/sara_seo" class="btn btn-outline" style="margin-right:12px;">تلگرام</a>
+    </div>
+  </section>
+  <footer>
+    <div class="container"><p>© ۱۴۰۵ سارا محمدی — مشاور سئو</p></div>
+  </footer>
+  <script>
+    const toggle = document.getElementById('themeToggle');
+    const html = document.documentElement;
+    const saved = localStorage.getItem('theme') || 'light';
+    html.setAttribute('data-theme', saved);
+    toggle.textContent = saved === 'dark' ? 'حالت روشن' : 'حالت تاریک';
+    toggle.addEventListener('click', () => {
+      const current = html.getAttribute('data-theme');
+      const next = current === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      toggle.textContent = next === 'dark' ? 'حالت روشن' : 'حالت تاریک';
+    });
+  </script>
+</body>
+</html>
